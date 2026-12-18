@@ -1,0 +1,120 @@
+{
+ "results": {
+  "GRAF-v2 tree branch": {
+   "PR_AUC": 0.4177393901747394,
+   "ROC_AUC": 0.9258787822460678,
+   "Precision": 0.5269121813031161,
+   "Recall": 0.39914163090128757,
+   "F1": 0.4542124542124542,
+   "threshold": 0.6567641685141216,
+   "Onset_Recall": 0.0,
+   "Mean_Lead_min": 0.0,
+   "n_onsets": 203.0,
+   "PR_AUC_sd": 0.0,
+   "ROC_AUC_sd": 0.0,
+   "F1_sd": 0.0,
+   "Onset_Recall_sd": 0.0,
+   "val_PR_AUC": 0.6761969409291098
+  },
+  "GRAF-v2 sequence branch": {
+   "PR_AUC": 0.3973674598397073,
+   "ROC_AUC": 0.8893158008091685,
+   "Precision": 0.6538461538461539,
+   "Recall": 0.3648068669527897,
+   "F1": 0.46831955922865015,
+   "threshold": 4.00161075592041,
+   "Onset_Recall": 0.0,
+   "Mean_Lead_min": 0.0,
+   "n_onsets": 203.0,
+   "PR_AUC_sd": 0.0,
+   "ROC_AUC_sd": 0.0,
+   "F1_sd": 0.0,
+   "Onset_Recall_sd": 0.0,
+   "val_PR_AUC": 0.6577968239465799
+  },
+  "GRAF-v2 hybrid (proposed)": {
+   "PR_AUC": 0.42082393222257064,
+   "ROC_AUC": 0.9258878371997917,
+   "Precision": 0.6219081272084805,
+   "Recall": 0.3776824034334764,
+   "F1": 0.4699599465954606,
+   "threshold": 5.27941941220417,
+   "Onset_Recall": 0.0,
+   "Mean_Lead_min": 0.0,
+   "n_onsets": 203.0,
+   "PR_AUC_sd": 0.0,
+   "ROC_AUC_sd": 0.0,
+   "F1_sd": 0.0,
+   "Onset_Recall_sd": 0.0,
+   "val_PR_AUC": 0.679269773963197
+  },
+  "_meta": {
+   "norm": "robust",
+   "groups": [
+    "core",
+    "multiscale",
+    "history",
+    "host",
+    "graph"
+   ],
+   "blend_w": [
+    0.8
+   ],
+   "seeds": 1,
+   "secs_per_seed": 159.79791259765625
+  }
+ },
+ "selection": [
+  {
+   "step": "all groups",
+   "norm": "robust",
+   "groups": "core+multiscale+history+host+graph",
+   "val_PR_AUC": 0.6761969409291098
+  },
+  {
+   "step": "all groups",
+   "norm": "classic",
+   "groups": "core+multiscale+history+host+graph",
+   "val_PR_AUC": 0.6720327155400548
+  },
+  {
+   "step": "drop multiscale",
+   "norm": "robust",
+   "groups": "core+history+host+graph",
+   "val_PR_AUC": 0.669111055477022
+  },
+  {
+   "step": "drop host",
+   "norm": "robust",
+   "groups": "core+multiscale+history+graph",
+   "val_PR_AUC": 0.6712445451468098
+  },
+  {
+   "step": "drop graph",
+   "norm": "robust",
+   "groups": "core+multiscale+history+host",
+   "val_PR_AUC": 0.6727864420247097
+  },
+  {
+   "step": "drop core",
+   "norm": "robust",
+   "groups": "multiscale+history+host+graph",
+   "val_PR_AUC": 0.6609732263298445
+  }
+ ],
+ "log": [
+  "features[robust]: 112 in 21s",
+  "features[classic]: 112 in 23s",
+  "[robust] all groups: val AP=0.6762",
+  "[classic] all groups: val AP=0.6720",
+  "[robust] drop multiscale: val AP=0.6691",
+  "[robust] drop host: val AP=0.6712",
+  "[robust] drop graph: val AP=0.6728",
+  "[robust] drop core: val AP=0.6610",
+  "selected on validation: norm=robust, groups=['core', 'multiscale', 'history', 'host', 'graph'], val AP=0.6762",
+  "seed 0: val AP tree=0.6762 seq=0.6578 blend(w=0.8)=0.6793",
+  "GRAF-v2 tree branch {'PR_AUC': 0.4177, 'ROC_AUC': 0.9259, 'Precision': 0.5269, 'Recall': 0.3991, 'F1': 0.4542, 'threshold': 0.6568, 'Onset_Recall': 0.0, 'Mean_Lead_min': 0.0, 'n_onsets': 203.0, 'PR_AUC_sd': 0.0, 'ROC_AUC_sd': 0.0, 'F1_sd': 0.0, 'Onset_Recall_sd': 0.0, 'val_PR_AUC': 0.6762}",
+  "GRAF-v2 sequence branch {'PR_AUC': 0.3974, 'ROC_AUC': 0.8893, 'Precision': 0.6538, 'Recall': 0.3648, 'F1': 0.4683, 'threshold': 4.0016, 'Onset_Recall': 0.0, 'Mean_Lead_min': 0.0, 'n_onsets': 203.0, 'PR_AUC_sd': 0.0, 'ROC_AUC_sd': 0.0, 'F1_sd': 0.0, 'Onset_Recall_sd': 0.0, 'val_PR_AUC': 0.6578}",
+  "GRAF-v2 hybrid (proposed) {'PR_AUC': 0.4208, 'ROC_AUC': 0.9259, 'Precision': 0.6219, 'Recall': 0.3777, 'F1': 0.47, 'threshold': 5.2794, 'Onset_Recall': 0.0, 'Mean_Lead_min': 0.0, 'n_onsets': 203.0, 'PR_AUC_sd': 0.0, 'ROC_AUC_sd': 0.0, 'F1_sd': 0.0, 'Onset_Recall_sd': 0.0, 'val_PR_AUC': 0.6793}"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "Alibaba cluster-trace-microservices-v2022",
+  "source": "https://github.com/alibaba/clusterdata/tree/master/cluster-trace-microservices-v2022",
+  "real_observations_only": true,
+  "minute_start": 0,
+  "minute_end_inclusive": 719,
+  "original_archives": 269,
+  "parquet_files": 299,
+  "original_compressed_bytes": 47980748298,
+  "original_input_rows": 2524158882,
+  "aggregate_bytes": 2565708485,
+  "coverage_minutes": {
+    "rt": 720,
+    "ms": 720,
+    "node": 719
+  },
+  "failed_archives": [],
+  "source_missing_node_minutes": [
+    0
+  ],
+  "quarantined_malformed_callgraph_rows": 12650,
+  "by_kind": {
+    "rt": {
+      "archives": 240,
+      "input_rows": 2107943915,
+      "output_rows": 18664835
+    },
+    "ms": {
+      "archives": 24,
+      "input_rows": 336805458,
+      "output_rows": 20267341
+    },
+    "node": {
+      "archives": 1,
+      "input_rows": 30587212,
+      "output_rows": 30587212
+    },
+    "cg": {
+      "archives": 4,
+      "input_rows": 48822297,
+      "output_rows": 180490
+    }
+  }
+}

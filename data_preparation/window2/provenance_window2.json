@@ -1,0 +1,11 @@
+{
+  "first_window_preparation_zip_sha256": "cdcd610b72061fbf85dc4ba974490c1f010ae71fb2ba841143f73eeab80b30d0",
+  "code_sha256": {
+    "fetch.py": "5c5b11b3c744fab14350cf9763f37d6669b51dcac56732d4009511592def6293",
+    "fetch_original.py": "8767f0190aebadc5139bf924573816333e1ad9c7f2b170f330ccdba16d2ca2ab",
+    "fast_aggregate.py": "f1d992ed402af3c37b58b1905168bc85db492bc0da4e6d826fa4b3715a5a6992",
+    "run_window2.py": "90175f7f3ab8c535bf6a166434617bf35984bf2185f8719a2d633e7d9d79c4e4",
+    "package_window2.py": "4cbd098918d3386aacdf926bfccfb17f3b4b3f030408e136ab29c037f5b43aa0"
+  },
+  "model_evaluation_performed": false
+}

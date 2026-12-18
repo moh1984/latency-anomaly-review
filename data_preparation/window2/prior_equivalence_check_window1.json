@@ -1,0 +1,27 @@
+{
+  "rt": {
+    "rows": 77798,
+    "columns": 38,
+    "max_absolute_difference": 5.960464477539063e-08,
+    "tolerance": "rtol=1e-10, atol=1e-10",
+    "passed": true
+  },
+  "ms": {
+    "rows": 844346,
+    "columns": 5,
+    "max_absolute_difference": 3.979039320256561e-13,
+    "tolerance": "rtol=1e-10, atol=1e-10",
+    "passed": true
+  },
+  "msnodes": {
+    "rows": 446901,
+    "passed": true
+  },
+  "cg": {
+    "rows": 50943,
+    "passed": true,
+    "rtol": 1e-10,
+    "atol": 1e-08,
+    "seconds": 36.27
+  }
+}

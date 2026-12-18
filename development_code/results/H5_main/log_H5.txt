@@ -1,0 +1,50 @@
+panel T=720 N=800; anomaly rate per minute=0.0063; train: n=310382 pos=0.0161; val: n=100800 pos=0.0143; test: n=104800 pos=0.0134
+  B1 Reactive 3-sigma: PR_AUC=0.0384, ROC_AUC=0.5941, Precision=0.0978, Recall=0.1067, F1=0.1020, threshold=3.3820, Onset_Recall=0.1340, Mean_Lead_min=1.9231, train_time_s=1.4000
+  B2 Isolation Forest: PR_AUC=0.0586, ROC_AUC=0.6849, Precision=0.0933, Recall=0.2162, F1=0.1303, threshold=0.4379, Onset_Recall=0.1907, Mean_Lead_min=2.9459, train_time_s=1.6000
+  B3 OC-SVM (MicroHECL): PR_AUC=0.0948, ROC_AUC=0.5971, Precision=0.2136, Recall=0.1792, F1=0.1949, threshold=24.8299, Onset_Recall=0.0619, Mean_Lead_min=4.5000, train_time_s=7.2000
+  B4 Random Forest: PR_AUC=0.1606, ROC_AUC=0.7126, Precision=0.4403, Recall=0.1991, F1=0.2742, threshold=0.4029, Onset_Recall=0.0567, Mean_Lead_min=2.5455, train_time_s=149.1000
+  B5 XGBoost-balanced: PR_AUC=0.2476, ROC_AUC=0.7800, Precision=0.4157, Recall=0.2262, F1=0.2930, threshold=0.8582, Onset_Recall=0.0722, Mean_Lead_min=3.2143, train_time_s=22.4000
+  B6 GBR forecast: PR_AUC=0.1775, ROC_AUC=0.7597, Precision=0.3079, Recall=0.2440, F1=0.2722, threshold=5.1176, Onset_Recall=0.0979, Mean_Lead_min=3.3158, train_time_s=3.3000
+B7 LSTM forecaster
+    epoch 1/5 loss=0.0571
+    epoch 2/5 loss=0.0498
+    epoch 3/5 loss=0.0490
+    epoch 4/5 loss=0.0487
+    epoch 5/5 loss=0.0479
+  B7 LSTM forecaster (Telemanom-style): PR_AUC=0.2148, ROC_AUC=0.7274, Precision=0.5119, Recall=0.1991, F1=0.2867, threshold=0.4553, Onset_Recall=0.0361, Mean_Lead_min=3.1429, train_time_s=123.7000
+B8 LSTM-AE
+    epoch 1/5 loss=0.0645
+    epoch 2/5 loss=0.0546
+    epoch 3/5 loss=0.0504
+    epoch 4/5 loss=0.0470
+    epoch 5/5 loss=0.0452
+  B8 LSTM-AE: PR_AUC=0.0372, ROC_AUC=0.6941, Precision=0.1022, Recall=0.0917, F1=0.0967, threshold=0.5233, Onset_Recall=0.0464, Mean_Lead_min=4.6667, train_time_s=95.7000
+B9 USAD
+    epoch 1/5 l1=0.0019 l2=0.0019
+    epoch 2/5 l1=0.0023 l2=-0.0001
+    epoch 3/5 l1=0.1685 l2=-0.0840
+    epoch 4/5 l1=0.1897 l2=-0.1262
+    epoch 5/5 l1=0.2023 l2=-0.1515
+  B9 USAD: PR_AUC=0.0194, ROC_AUC=0.5346, Precision=0.0570, Recall=0.0249, F1=0.0347, threshold=0.1490, Onset_Recall=0.0258, Mean_Lead_min=5.0000, train_time_s=62.9000
+B10 Seer
+    epoch 1/5 loss=0.9405
+    epoch 2/5 loss=0.7889
+    epoch 3/5 loss=0.7316
+    epoch 4/5 loss=0.6972
+    epoch 5/5 loss=0.6672
+  B10 Seer (CNN+LSTM): PR_AUC=0.2470, ROC_AUC=0.7813, Precision=0.3593, Recall=0.3478, F1=0.3535, threshold=2.7619, Onset_Recall=0.1959, Mean_Lead_min=4.2368, train_time_s=50.0000
+B11 Sinan
+    epoch 1/5 loss=0.0610
+    epoch 2/5 loss=0.0529
+    epoch 3/5 loss=0.0510
+    epoch 4/5 loss=0.0492
+    epoch 5/5 loss=0.0473
+  B11 Sinan (CNN+BT): PR_AUC=0.2387, ROC_AUC=0.7622, Precision=0.4204, Recall=0.2404, F1=0.3059, threshold=0.3072, Onset_Recall=0.1082, Mean_Lead_min=3.4762, train_time_s=30.7000
+GRAF (proposed)
+  GRAF (proposed): PR_AUC=0.2835, ROC_AUC=0.8556, Precision=0.3867, Recall=0.2560, F1=0.3081, threshold=0.2785, Onset_Recall=0.1392, Mean_Lead_min=3.8148, train_time_s=57.4000
+  GRAF w/o call-graph features: PR_AUC=0.2841, ROC_AUC=0.8617, Precision=0.4902, Recall=0.2127, F1=0.2966, threshold=0.4048, Onset_Recall=0.0722, Mean_Lead_min=3.0714, train_time_s=36.7000
+  GRAF w/o multi-scale features: PR_AUC=0.2914, ROC_AUC=0.8586, Precision=0.5438, Recall=0.2603, F1=0.3521, threshold=0.3588, Onset_Recall=0.1237, Mean_Lead_min=4.5833, train_time_s=22.8000
+  GRAF w/o anomaly-history features: PR_AUC=0.2628, ROC_AUC=0.8285, Precision=0.3967, Recall=0.2404, F1=0.2994, threshold=0.2862, Onset_Recall=0.1082, Mean_Lead_min=3.0952, train_time_s=57.4000
+  GRAF w/o host-interference features: PR_AUC=0.2968, ROC_AUC=0.8601, Precision=0.4830, Recall=0.2326, F1=0.3140, threshold=0.3738, Onset_Recall=0.1082, Mean_Lead_min=3.2381, train_time_s=52.2000
+  GRAF w/o robust normalisation: PR_AUC=0.3118, ROC_AUC=0.8764, Precision=0.4764, Recall=0.2802, F1=0.3529, threshold=0.3174, Onset_Recall=0.1443, Mean_Lead_min=3.9286, train_time_s=59.7000
+done

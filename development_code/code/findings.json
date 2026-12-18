@@ -1,0 +1,9 @@
+[
+ "GRAF-v2 has the highest test PR-AUC at every horizon: 0.421 vs 0.382 for the best baseline at H = 1 (XGBoost-balanced), 0.316 vs 0.255 at H = 5 (Seer, 3-seed mean) and 0.279 vs 0.206 at H = 10 (Seer). At H = 5 its paired bootstrap advantage over every baseline has a 95% interval above zero.",
+ "At the validation-tuned threshold, GRAF-v2 has the best F1 at H = 1 (0.470 vs 0.452, LSTM forecaster) and H = 10 (0.317 vs 0.282, Seer). At H = 5 it is level with Seer (0.347 ± 0.012 vs 0.352 ± 0.004).",
+ "Early warning of fresh anomaly starts remains weak for every method. At H = 5 Seer warns more onsets (0.162 ± 0.025) than GRAF-v2 (0.115). In ranking terms GRAF-v2 is still best on fresh anomalies (PR-AUC 0.054 vs at most 0.020 for the baselines), but that is only about 7.6 times the 0.71% base rate.",
+ "Unsupervised detectors (Isolation Forest, LSTM-AE, USAD) and reactive 3-sigma alerting are close to random for prediction: test PR-AUC 0.019 to 0.059 at H = 5, against a 0.013 base rate. Supervised models that learn from past anomalies do far better.",
+ "Recent anomaly history is the strongest single signal: the top features by gain are anomaly counts over 10, 60 and 30 minutes and minutes since the last anomaly. Recurring anomalies are much easier to predict (PR-AUC about 0.55) than fresh ones.",
+ "Call-graph features reach only 12% of services because of the ID mismatch between tables (Section 4.3). Dropping them lowers validation PR-AUC only slightly (0.490 to 0.485 at H = 5), so the graph idea is not fully tested on this trace.",
+ "Limitations: one 12-hour window (the first 12 of 13 days); anomaly labels are derived from response time, not ground truth; the test window has fewer anomalies than training (0.43% vs 0.74% of minutes); baselines are re-implementations adapted to one common task, not the original systems. The pre-registered v1 design was revised to v2 using validation data only (Section 8.3)."
+]

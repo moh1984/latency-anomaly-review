@@ -1,0 +1,124 @@
+{
+ "results": {
+  "GRAF-v2 tree branch": {
+   "PR_AUC": 0.31188853499418184,
+   "ROC_AUC": 0.8748082837577495,
+   "Precision": 0.49755545723872135,
+   "Recall": 0.26126126126126126,
+   "F1": 0.34209361934451943,
+   "threshold": 0.015354606037413288,
+   "Onset_Recall": 0.12199312714776633,
+   "Mean_Lead_min": 4.059782608695652,
+   "n_onsets": 194.0,
+   "PR_AUC_sd": 0.002236556783579962,
+   "ROC_AUC_sd": 0.0016532034396265478,
+   "F1_sd": 0.01117339068337473,
+   "Onset_Recall_sd": 0.03375753041991151,
+   "val_PR_AUC": 0.4862255241221423
+  },
+  "GRAF-v2 sequence branch": {
+   "PR_AUC": 0.27111196321540987,
+   "ROC_AUC": 0.8392905182184923,
+   "Precision": 0.46053961271968563,
+   "Recall": 0.2828354670459934,
+   "F1": 0.3498225657078467,
+   "threshold": 3.2650389671325684,
+   "Onset_Recall": 0.14948453608247422,
+   "Mean_Lead_min": 4.41358024691358,
+   "n_onsets": 194.0,
+   "PR_AUC_sd": 0.002385206634519493,
+   "ROC_AUC_sd": 0.009132390509962689,
+   "F1_sd": 0.013733800187569051,
+   "Onset_Recall_sd": 0.00728976063078915,
+   "val_PR_AUC": 0.44505808773175465
+  },
+  "GRAF-v2 hybrid (proposed)": {
+   "PR_AUC": 0.31587626670597174,
+   "ROC_AUC": 0.8785506078278843,
+   "Precision": 0.5036707642521793,
+   "Recall": 0.2655286865813182,
+   "F1": 0.3470683753688242,
+   "threshold": 3.429241687094207,
+   "Onset_Recall": 0.11512027491408934,
+   "Mean_Lead_min": 4.386172839506172,
+   "n_onsets": 194.0,
+   "PR_AUC_sd": 0.0022114491138070713,
+   "ROC_AUC_sd": 0.002931941176995408,
+   "F1_sd": 0.01248142392633618,
+   "Onset_Recall_sd": 0.027058446302446082,
+   "val_PR_AUC": 0.4883789369539498
+  },
+  "_meta": {
+   "norm": "classic",
+   "groups": [
+    "core",
+    "multiscale",
+    "history",
+    "host",
+    "graph"
+   ],
+   "blend_w": [
+    0.9,
+    0.8,
+    0.8
+   ],
+   "seeds": 3,
+   "secs_per_seed": 148.65969785054526
+  }
+ },
+ "selection": [
+  {
+   "step": "all groups",
+   "norm": "robust",
+   "groups": "core+multiscale+history+host+graph",
+   "val_PR_AUC": 0.47413660763621635
+  },
+  {
+   "step": "all groups",
+   "norm": "classic",
+   "groups": "core+multiscale+history+host+graph",
+   "val_PR_AUC": 0.490471069308324
+  },
+  {
+   "step": "drop multiscale",
+   "norm": "classic",
+   "groups": "core+history+host+graph",
+   "val_PR_AUC": 0.44054780533120164
+  },
+  {
+   "step": "drop host",
+   "norm": "classic",
+   "groups": "core+multiscale+history+graph",
+   "val_PR_AUC": 0.4852810485482662
+  },
+  {
+   "step": "drop graph",
+   "norm": "classic",
+   "groups": "core+multiscale+history+host",
+   "val_PR_AUC": 0.48544899295005717
+  },
+  {
+   "step": "drop core",
+   "norm": "classic",
+   "groups": "multiscale+history+host+graph",
+   "val_PR_AUC": 0.47587893693000716
+  }
+ ],
+ "log": [
+  "features[robust]: 112 in 23s",
+  "features[classic]: 112 in 23s",
+  "[robust] all groups: val AP=0.4741",
+  "[classic] all groups: val AP=0.4905",
+  "[classic] drop multiscale: val AP=0.4405",
+  "[classic] drop host: val AP=0.4853",
+  "[classic] drop graph: val AP=0.4854",
+  "[classic] drop core: val AP=0.4759",
+  "selected on validation: norm=classic, groups=['core', 'multiscale', 'history', 'host', 'graph'], val AP=0.4905",
+  "seed 0: val AP tree=0.4905 seq=0.4435 blend(w=0.9)=0.4907",
+  "seed 1: val AP tree=0.4827 seq=0.4443 blend(w=0.8)=0.4863",
+  "seed 2: val AP tree=0.4855 seq=0.4473 blend(w=0.8)=0.4881",
+  "GRAF-v2 tree branch {'PR_AUC': 0.3119, 'ROC_AUC': 0.8748, 'Precision': 0.4976, 'Recall': 0.2613, 'F1': 0.3421, 'threshold': 0.0154, 'Onset_Recall': 0.122, 'Mean_Lead_min': 4.0598, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0022, 'ROC_AUC_sd': 0.0017, 'F1_sd': 0.0112, 'Onset_Recall_sd': 0.0338, 'val_PR_AUC': 0.4862}",
+  "GRAF-v2 sequence branch {'PR_AUC': 0.2711, 'ROC_AUC': 0.8393, 'Precision': 0.4605, 'Recall': 0.2828, 'F1': 0.3498, 'threshold': 3.265, 'Onset_Recall': 0.1495, 'Mean_Lead_min': 4.4136, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0024, 'ROC_AUC_sd': 0.0091, 'F1_sd': 0.0137, 'Onset_Recall_sd': 0.0073, 'val_PR_AUC': 0.4451}",
+  "GRAF-v2 hybrid (proposed) {'PR_AUC': 0.3159, 'ROC_AUC': 0.8786, 'Precision': 0.5037, 'Recall': 0.2655, 'F1': 0.3471, 'threshold': 3.4292, 'Onset_Recall': 0.1151, 'Mean_Lead_min': 4.3862, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0022, 'ROC_AUC_sd': 0.0029, 'F1_sd': 0.0125, 'Onset_Recall_sd': 0.0271, 'val_PR_AUC': 0.4884}"
+ ]
+}

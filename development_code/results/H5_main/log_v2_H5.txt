@@ -1,0 +1,16 @@
+features[robust]: 112 in 23s
+features[classic]: 112 in 23s
+[robust] all groups: val AP=0.4741
+[classic] all groups: val AP=0.4905
+[classic] drop multiscale: val AP=0.4405
+[classic] drop host: val AP=0.4853
+[classic] drop graph: val AP=0.4854
+[classic] drop core: val AP=0.4759
+selected on validation: norm=classic, groups=['core', 'multiscale', 'history', 'host', 'graph'], val AP=0.4905
+seed 0: val AP tree=0.4905 seq=0.4435 blend(w=0.9)=0.4907
+seed 1: val AP tree=0.4827 seq=0.4443 blend(w=0.8)=0.4863
+seed 2: val AP tree=0.4855 seq=0.4473 blend(w=0.8)=0.4881
+GRAF-v2 tree branch {'PR_AUC': 0.3119, 'ROC_AUC': 0.8748, 'Precision': 0.4976, 'Recall': 0.2613, 'F1': 0.3421, 'threshold': 0.0154, 'Onset_Recall': 0.122, 'Mean_Lead_min': 4.0598, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0022, 'ROC_AUC_sd': 0.0017, 'F1_sd': 0.0112, 'Onset_Recall_sd': 0.0338, 'val_PR_AUC': 0.4862}
+GRAF-v2 sequence branch {'PR_AUC': 0.2711, 'ROC_AUC': 0.8393, 'Precision': 0.4605, 'Recall': 0.2828, 'F1': 0.3498, 'threshold': 3.265, 'Onset_Recall': 0.1495, 'Mean_Lead_min': 4.4136, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0024, 'ROC_AUC_sd': 0.0091, 'F1_sd': 0.0137, 'Onset_Recall_sd': 0.0073, 'val_PR_AUC': 0.4451}
+GRAF-v2 hybrid (proposed) {'PR_AUC': 0.3159, 'ROC_AUC': 0.8786, 'Precision': 0.5037, 'Recall': 0.2655, 'F1': 0.3471, 'threshold': 3.4292, 'Onset_Recall': 0.1151, 'Mean_Lead_min': 4.3862, 'n_onsets': 194.0, 'PR_AUC_sd': 0.0022, 'ROC_AUC_sd': 0.0029, 'F1_sd': 0.0125, 'Onset_Recall_sd': 0.0271, 'val_PR_AUC': 0.4884}
+done
